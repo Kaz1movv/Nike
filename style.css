@@ -1,0 +1,159 @@
+/* ...existing code... */
+
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 0 32px;
+    font-family: 'Arial', sans-serif;
+
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 64px;
+}
+
+.navbar-logo img {
+    height: 32px;
+}
+
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 40px; /* gapni oshirdik */
+    position: relative;
+}
+
+.navbar-menu li {
+    position: relative;
+}
+
+.navbar-menu li a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    padding-bottom: 8px; /* pastki joy */
+    transition: color 0.2s, border-bottom 0.2s, margin-bottom 0.2s;
+}
+
+.navbar-menu li a:hover {
+    color: #0057e7; /* Nike ko'k */
+    border-bottom: 3px solid #0057e7;
+    margin-bottom: 16px;
+}
+
+.navbar-menu li .navbar-dropdown {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    min-width: 180px;
+    background: #fff;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+    border-radius: 0 0 12px 12px;
+    padding: 18px 0;
+    z-index: 10;
+    margin-top: 20px;
+}
+
+.navbar-menu li:hover .navbar-dropdown {
+    display: block;
+}
+
+.navbar-dropdown a {
+    display: block;
+    padding: 10px 32px;
+    color: #222;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+    margin-bottom: 4px;
+}
+
+.navbar-dropdown a:hover {
+    color: #0057e7;
+    background: #f0f0f0;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-search-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 24px;
+    transition: background 0.2s;
+}
+
+.navbar-search-wrapper:hover {
+    background: #f0f0f0;
+}
+
+/* Lupa icon joylashuvi uchun input padding */
+.navbar-search {
+    border: 1px solid #ddd;
+    border-radius: 24px;
+    padding: 6px 16px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+    margin-right: 10px;
+    padding-left: 48px;
+    position: relative;
+    background: url('https://img.icons8.com/ios-glyphs/30/000000/search--v1.png') no-repeat 20px center;
+    background-size: 18px 18px;
+}
+
+/* ...existing code... */
+
+.navbar-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+.navbar-icon img {
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+.navbar-icon:hover {
+    background: #e0e0e0;
+}
+
+.navbar-icon img:hover {
+    filter: brightness(0.7);
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .navbar-container {
+        flex-direction: column;
+        height: auto;
+        padding: 16px 0;
+    }
+    .navbar-menu {
+        gap: 16px;
+    }
+    .navbar-actions {
+        margin-top: 8px;
+    }
+}
